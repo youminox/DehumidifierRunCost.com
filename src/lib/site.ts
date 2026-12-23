@@ -4,7 +4,7 @@ export const SITE_URL = "https://dehumidifierruncost.com";
 export const SITE_TAGLINE = "Dehumidifier Monthly Electricity Cost Calculator & Real-World Cycling Guides";
 export const ADSENSE_CLIENT = "ca-pub-1070738569472471";
 
-export const LEGAL_OWNER = "CARLOS LINGAN BORJA";
+export const LEGAL_OWNER = "CARLOS EDEN LINGAN BORJA";
 export const LEGAL_LOCATION = "Lima, Peru";
 export const LEGAL_EMAIL = "info@charlielingan.com";
 

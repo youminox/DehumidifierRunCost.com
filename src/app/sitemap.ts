@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/privacy-policy/",
     "/terms-of-service/",
     "/affiliate-disclosure/",
+    "/carlos-eden-lingan-borja/",
     "/legal-notice/",
   ].map((p) => ({
     url: `${SITE_URL}${p || "/"}`,

@@ -12,7 +12,7 @@ export default function Footer() {
               Independent dehumidifier electricity cost calculators, compressor-cycling measurement guides, and side-by-side comparisons for basements, laundry rooms, and coastal beach houses.
             </p>
             <p className="mt-4 text-xs text-slate-400">
-              Operated by {LEGAL_OWNER} ({LEGAL_LOCATION}) · Contact:{" "}
+              {LEGAL_LOCATION} · Contact:{" "}
               <a href={`mailto:${LEGAL_EMAIL}`} className="underline hover:text-white">
                 {LEGAL_EMAIL}
               </a>
@@ -40,9 +40,18 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 border-t border-slate-800 pt-6 text-xs text-slate-500 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} {SITE_DOMAIN}. As an Amazon Associate, {SITE_DOMAIN} earns from qualifying purchases.</p>
-          <p>All power estimates assume real-world compressor duty cycling.</p>
+        <div className="mt-10 border-t border-slate-800 pt-6 text-xs text-slate-400 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          <p>
+            © {new Date().getFullYear()} {SITE_DOMAIN}. This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-teal-300 underline decoration-teal-500/60 underline-offset-4 transition hover:text-white"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
+          </p>
+          <p>As an Amazon Associate, {SITE_DOMAIN} earns from qualifying purchases.</p>
         </div>
       </div>
     </footer>
